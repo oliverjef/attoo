@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amanda Tattoo | Blackwork Autoral</title>
+    
+    <link rel="stylesheet" href="CSS/style.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Syne+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+<body id="inicio">
+
+    <header class="caixa">
+        <div class="cabecalho">
+            <h1>AMANDA<span>TATTO</span></h1>
+        </div>
+        <nav class="navbar">
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#historia">Sobre</a></li>
+                <li><a href="#trabalhos">Trabalhos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="portfolio-slider">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/Captura de tela 2026-03-31 112201.webp" alt="Tattoo 1"></div>
+                <div class="swiper-slide"><img src="img/Captura de tela 2026-03-31 112227.webp" alt="Tattoo 2"></div>
+                <div class="swiper-slide"><img src="img/Captura de tela 2026-03-31 112246.webp" alt="Tattoo 3"></div>
+                <div class="swiper-slide"><img src="img/Captura de tela 2026-03-31 112307.webp" alt="Tattoo 4"></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </section>
+
+    <section class="ahisto" id="historia">
+        <div class="caixaapresent">
+            <img src="img/Captura de tela 2026-03-31 111430.webp" alt="Amanda Lucateli">
+            <h2>HISTÓRIA</h2>
+            <p>
+                Mergulhada em uma busca incessante pela expressão visual, Amanda Lucateli define sua trajetória como uma entrega absoluta e visceral à paixão pela arte. Para ela, o corpo humano não é apenas um suporte, mas uma galeria viva onde o <span>Blackwork autoral</span> ganha voz através de contrastes profundos e traços que respeitam a anatomia e a alma. Fugindo do óbvio e das tendências passageiras, seu trabalho manifesta o equilíbrio entre a força bruta da tinta preta e a delicadeza do detalhe exclusivo, transformando cada cicatriz, curva e história em uma narrativa eterna e profundamente artística.
+            </p>
+        </div>
+    </section>
+
+    <section class="galeria-fixa" id="trabalhos">
+        <div class="titulo-galeria">
+            <h2>PORTFÓLIO E FLASHES</h2>
+        </div>
+        <div class="grid-galeria">
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112307.webp" alt="Tattoo Caveira"></div>
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112452.png" alt="Tattoo Lobo"></div>
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112509.webp" alt="Tattoo Ornamental"></div>
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112436.webp" alt="Tattoo Floral"></div>
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112535.webp" alt="Tattoo Geométrico"></div>
+            <div class="item-galeria"><img src="img/Captura de tela 2026-03-31 112509.webp" alt="Tattoo Blackwork"></div>
+        </div>
+    </section>
+
+    <div id="lightbox" class="lightbox" onclick="fecharImagem()">
+        <span class="fechar">&times;</span>
+        <img class="conteudo-lightbox" id="img_real">
+        <div id="legenda"></div>
+    </div>
+
+    <footer class="rodape" id="contato">
+        <div class="conteudo-rodape">
+            
+            <div class="rodape-bloco">
+                <h3>AMANDA<span>TATTO</span></h3>
+                <p>Transformando histórias em arte na pele.</p>
+                <div class="redes-sociais">
+                    <a href="https://instagram.com/SEU_USER" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/5511999999999" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a href="mailto:contato@amandatattoo.com.br"><i class="far fa-envelope"></i></a>
+                </div>
+            </div>
+
+            <div class="rodape-bloco">
+                <h4>NAVEGAÇÃO</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#historia">A Artista</a></li>
+                    <li><a href="#trabalhos">Galeria</a></li>
+                </ul>
+            </div>
+
+            <div class="rodape-bloco">
+                <h4>ESTÚDIO</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Rua Exemplo, 123 - Vila Mariana</p>
+                <p>São Paulo - SP</p>
+                <a href="https://wa.me/5511999999999" class="btn-rodape" target="_blank">
+                    <i class="fab fa-whatsapp"></i> AGENDAR AGORA
+                </a>
+            </div>
+        </div>
+
+        <div class="direitos">
+            <p>&copy; 2026 Amanda Tattoo. Desenvolvido por <strong>J.O Tech</strong>.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Configuração do Slider Swiper
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            breakpoints: {
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 }
+            }
+        });
+
+        // Lógica do Lightbox (Zoom)
+        function abrirImagem(src, alt) {
+            const lightbox = document.getElementById("lightbox");
+            const imgReal = document.getElementById("img_real");
+            const legenda = document.getElementById("legenda");
+            lightbox.style.display = "flex";
+            imgReal.src = src;
+            legenda.innerHTML = alt || "Trabalho Autoral";
+        }
+
+        function fecharImagem() {
+            document.getElementById("lightbox").style.display = "none";
+        }
+
+        // Aplica o clique em todas as imagens
+        document.querySelectorAll('.item-galeria img, .swiper-slide img').forEach(img => {
+            img.style.cursor = "zoom-in";
+            img.onclick = () => abrirImagem(img.src, img.alt);
+        });
+    </script>
+</body>
+</html>
